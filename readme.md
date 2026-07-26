@@ -169,7 +169,7 @@ cd vw-calculator
 ```
 
 **Atau langsung gunakan secara online:**  
-[Buka VW Calculator]( https://adex-dev.github.io/vw-calculator)
+[Buka VW Calculator](http://calculator.akmadnudin.com/)
 
 ---
 
