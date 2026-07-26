@@ -166,12 +166,10 @@ cd vw-calculator
 
 # 3. Buka di browser
 # Cukup double-click index.html atau buka dengan Live Server
-# demo
-    https://adex-dev.github.io/vw-calculator
 ```
 
 **Atau langsung gunakan secara online:**  
-[Buka VW Calculator](#) *(link menyusul)*
+[Buka VW Calculator]( https://adex-dev.github.io/vw-calculator)
 
 ---
 
